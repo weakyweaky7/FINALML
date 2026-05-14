@@ -33,10 +33,6 @@ from config import (
 from modeling import TeacherModel, StudentModel
 
 
-# ============================================================
-# Fast diagnostic settings for Mac CPU
-# ============================================================
-
 TRAIN_SAMPLE_SIZE = 500
 VAL_SAMPLE_SIZE = 200
 

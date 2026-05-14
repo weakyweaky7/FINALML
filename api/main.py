@@ -10,10 +10,6 @@ from pydantic import BaseModel, Field
 from transformers import AutoTokenizer
 
 
-# ============================================================
-# Project paths
-# ============================================================
-
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 SRC_DIR = PROJECT_ROOT / "src"
 STATIC_DIR = PROJECT_ROOT / "static"
@@ -24,10 +20,6 @@ if str(SRC_DIR) not in sys.path:
 if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
-
-# ============================================================
-# Import project modules
-# ============================================================
 
 from config import MODEL_NAME, DEVICE
 
@@ -51,10 +43,6 @@ from legal_layer import (
 from final_explain import build_human_explanation
 
 
-# ============================================================
-# FastAPI app
-# ============================================================
-
 app = FastAPI(
     title="Legal Judgment Prediction API",
     description=(
@@ -72,10 +60,6 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-
-# ============================================================
-# Load model once at startup
-# ============================================================
 
 print("Loading final legal judgment model...")
 
@@ -96,9 +80,6 @@ print(f"Default abstain confidence threshold: {ABSTAIN_CONFIDENCE_THRESHOLD}")
 print(f"Default abstain margin threshold: {ABSTAIN_MARGIN_THRESHOLD}")
 
 
-# ============================================================
-# Request / Response schemas
-# ============================================================
 
 class PredictRequest(BaseModel):
     text: str = Field(..., min_length=5, description="Full judgment text")
@@ -172,9 +153,6 @@ class ExplainRequest(BaseModel):
     )
 
 
-# ============================================================
-# Helper functions
-# ============================================================
 
 def looks_like_uncertain_demo_text(text: str) -> bool:
     """
@@ -396,9 +374,6 @@ def run_full_explanation(
     return final_result
 
 
-# ============================================================
-# Routes
-# ============================================================
 
 @app.get("/")
 def serve_frontend():

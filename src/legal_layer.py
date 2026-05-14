@@ -8,9 +8,7 @@ import pandas as pd
 from config import ROOT_DIR, MODELS_DIR
 
 
-# ============================================================
-# Paths
-# ============================================================
+ 
 
 LEGAL_NORMS_PATH = ROOT_DIR / "legal_dict" / "legal_norms.csv"
 DEFAULT_LIME_PATH = MODELS_DIR / "lime_explanations" / "latest_lime_explanation.json"
@@ -18,11 +16,7 @@ DEFAULT_LIME_PATH = MODELS_DIR / "lime_explanations" / "latest_lime_explanation.
 LEGAL_OUTPUT_DIR = MODELS_DIR / "legal_layer"
 LEGAL_OUTPUT_PATH = LEGAL_OUTPUT_DIR / "latest_legal_explanation.json"
 
-
-# ============================================================
-# Filtering settings
-# ============================================================
-
+ 
 STOPWORDS = {
     "the", "a", "an", "and", "or", "but", "if", "then",
     "in", "on", "at", "by", "for", "from", "to", "of", "with",
@@ -42,9 +36,7 @@ MASK_ARTIFACTS = {
 }
 
 
-# ============================================================
-# Text helpers
-# ============================================================
+ 
 
 def normalize_word(word):
     word = str(word).lower()
@@ -143,9 +135,7 @@ def extract_keyword_tokens(keyword):
     return tokens
 
 
-# ============================================================
-# Legal pattern matching
-# ============================================================
+
 
 def score_pattern(pattern_row, important_words, chunk_text):
     """
@@ -251,9 +241,6 @@ def match_legal_patterns(
     return results[:top_k]
 
 
-# ============================================================
-# Loading and saving
-# ============================================================
 
 def load_lime_explanation(path):
     with open(path, "r") as f:
@@ -290,9 +277,6 @@ def save_result(result, output_path):
     return output_path
 
 
-# ============================================================
-# Printing
-# ============================================================
 
 def print_legal_explanation(result):
     prediction = result["prediction_result"]
@@ -341,9 +325,6 @@ def print_legal_explanation(result):
     print("==========================================================")
 
 
-# ============================================================
-# Main
-# ============================================================
 
 def main():
     parser = argparse.ArgumentParser(

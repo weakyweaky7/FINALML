@@ -1,27 +1,39 @@
 # Python
 __pycache__/
 *.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
 .venv/
 venv/
 env/
 
-# Mac
+# System files
 .DS_Store
 
-# Data / private files
-raw/
-splits/
+# Secrets
+.env
+*.env
+
+# Large/raw data
+data/raw/
+*.csv.gz
+*.zip
+
+# Local database
 *.db
-legal_cases.db
+*.sqlite
+*.sqlite3
 
-# ML tracking
+# ML runs/cache
 mlruns/
-.trash/
-
-# Large model checkpoints
-*.pt
-*.bin
-*.safetensors
-
-# Jupyter
+.cache/
 .ipynb_checkpoints/
+
+# Logs
+*.log
+
+# Processed datasets and splits
+data/processed/*.csv
+data/splits/*.csv

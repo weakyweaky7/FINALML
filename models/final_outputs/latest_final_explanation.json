@@ -1,0 +1,288 @@
+{
+    "prediction": "Uncertain",
+    "final_prediction": "Uncertain",
+    "raw_prediction": "Accepted",
+    "confidence": 0.9535,
+    "probability_accepted": 0.9535,
+    "probability_rejected": 0.0465,
+    "probability_margin": 0.907,
+    "risk_level": "High",
+    "reason": "The model confidence is below the legal decision threshold or the probability margin between classes is too small.",
+    "recommendation": "Human legal review is required before making any conclusion.",
+    "is_abstained": true,
+    "prediction_result": {
+        "prediction": "Uncertain",
+        "final_prediction": "Uncertain",
+        "raw_prediction": "Accepted",
+        "raw_predicted_label": 1,
+        "final_predicted_label": null,
+        "predicted_label": 1,
+        "probability_accepted": 0.9535,
+        "probability_rejected": 0.0465,
+        "prob_accepted": 0.9535,
+        "prob_rejected": 0.0465,
+        "confidence": 0.9535,
+        "probability_margin": 0.907,
+        "margin": 0.907,
+        "threshold": 0.37,
+        "decision_threshold": 0.37,
+        "abstain_confidence_threshold": 0.99,
+        "abstain_margin_threshold": 0.3,
+        "is_abstained": true,
+        "risk_level": "High",
+        "reason": "The model confidence is below the legal decision threshold or the probability margin between classes is too small.",
+        "recommendation": "Human legal review is required before making any conclusion.",
+        "chunks_analyzed": 3,
+        "chunk_probabilities": [
+            0.13328425586223602,
+            0.1313876509666443,
+            0.9535191655158997
+        ],
+        "most_influential_chunk_index": 2,
+        "most_influential_chunk_probability": 0.9535191655158997,
+        "most_influential_chunk_text": "fide object. since in service matters public interest litigation cannot be filed there is no scope for taking action for contempt, particularly, when the petition is itself not maintainable. in any event, by order dated 15. 4. 2002 this court had stayed operation of the high courts order. judged in the above said background the high court was not justified in entertaining the writ petition. the judgment of the high court is indefensible and is therefore set aside. the appeals are [ outcome _ word ] with no orders as to costs."
+    },
+    "true_label": 1,
+    "lime_result_raw": {
+        "explained_label": 1,
+        "explained_class": "Accepted",
+        "num_features": 12,
+        "num_samples": 500,
+        "lime_weights": [
+            {
+                "word": "aside",
+                "weight": 0.27826387286601784
+            },
+            {
+                "word": "set",
+                "weight": 0.11868227422327914
+            },
+            {
+                "word": "judgment",
+                "weight": 0.05984377036991091
+            },
+            {
+                "word": "the",
+                "weight": 0.044318003370778646
+            },
+            {
+                "word": "costs",
+                "weight": 0.04271185264016898
+            },
+            {
+                "word": "of",
+                "weight": 0.03660009962824272
+            },
+            {
+                "word": "therefore",
+                "weight": 0.03468855639455055
+            },
+            {
+                "word": "entertaining",
+                "weight": -0.029600619249900317
+            },
+            {
+                "word": "indefensible",
+                "weight": 0.029327806997954335
+            },
+            {
+                "word": "judged",
+                "weight": -0.023536280806528156
+            },
+            {
+                "word": "2002",
+                "weight": 0.018164718758092502
+            },
+            {
+                "word": "taking",
+                "weight": 0.013821335545934682
+            }
+        ],
+        "supportive_words": [
+            {
+                "word": "aside",
+                "weight": 0.27826387286601784
+            },
+            {
+                "word": "set",
+                "weight": 0.11868227422327914
+            },
+            {
+                "word": "judgment",
+                "weight": 0.05984377036991091
+            },
+            {
+                "word": "the",
+                "weight": 0.044318003370778646
+            },
+            {
+                "word": "costs",
+                "weight": 0.04271185264016898
+            },
+            {
+                "word": "of",
+                "weight": 0.03660009962824272
+            },
+            {
+                "word": "therefore",
+                "weight": 0.03468855639455055
+            },
+            {
+                "word": "indefensible",
+                "weight": 0.029327806997954335
+            },
+            {
+                "word": "2002",
+                "weight": 0.018164718758092502
+            },
+            {
+                "word": "taking",
+                "weight": 0.013821335545934682
+            }
+        ],
+        "opposing_words": [
+            {
+                "word": "entertaining",
+                "weight": -0.029600619249900317
+            },
+            {
+                "word": "judged",
+                "weight": -0.023536280806528156
+            }
+        ]
+    },
+    "filtered_lime": {
+        "supportive_words": [
+            {
+                "word": "aside",
+                "weight": 0.27826387286601784,
+                "absolute_weight": 0.27826387286601784
+            },
+            {
+                "word": "set",
+                "weight": 0.11868227422327914,
+                "absolute_weight": 0.11868227422327914
+            },
+            {
+                "word": "judgment",
+                "weight": 0.05984377036991091,
+                "absolute_weight": 0.05984377036991091
+            },
+            {
+                "word": "costs",
+                "weight": 0.04271185264016898,
+                "absolute_weight": 0.04271185264016898
+            },
+            {
+                "word": "indefensible",
+                "weight": 0.029327806997954335,
+                "absolute_weight": 0.029327806997954335
+            },
+            {
+                "word": "taking",
+                "weight": 0.013821335545934682,
+                "absolute_weight": 0.013821335545934682
+            }
+        ],
+        "opposing_words": [
+            {
+                "word": "entertaining",
+                "weight": -0.029600619249900317,
+                "absolute_weight": 0.029600619249900317
+            },
+            {
+                "word": "judged",
+                "weight": -0.023536280806528156,
+                "absolute_weight": 0.023536280806528156
+            }
+        ],
+        "removed_noise_examples": [
+            "the",
+            "in",
+            "and",
+            "of",
+            "is",
+            "outcome",
+            "word"
+        ]
+    },
+    "related_legal_patterns": [
+        {
+            "pattern_id": "JUDGMENT_SET_ASIDE",
+            "title": "Judgment set aside",
+            "outcome_type": "Accepted",
+            "description": "Used when a previous judgment is overturned or found legally unsustainable.",
+            "score": 15.8219079866159,
+            "matched_keywords": [
+                "aside",
+                "indefensible",
+                "judgment",
+                "judgment set aside",
+                "not justified",
+                "set aside"
+            ],
+            "matched_lime_words": [
+                "aside",
+                "indefensible",
+                "judgment",
+                "set"
+            ]
+        },
+        {
+            "pattern_id": "PUBLIC_INTEREST_LITIGATION",
+            "title": "Public interest litigation issue",
+            "outcome_type": "Neutral",
+            "description": "Used when the case discusses maintainability of public interest litigation or related procedural issues.",
+            "score": 5.0,
+            "matched_keywords": [
+                "public interest litigation",
+                "service matters"
+            ],
+            "matched_lime_words": []
+        },
+        {
+            "pattern_id": "COSTS_ORDER",
+            "title": "Costs order",
+            "outcome_type": "Neutral",
+            "description": "Used when the judgment discusses legal costs.",
+            "score": 4.92711852640169,
+            "matched_keywords": [
+                "costs",
+                "no orders as to costs",
+                "with costs"
+            ],
+            "matched_lime_words": [
+                "costs"
+            ]
+        },
+        {
+            "pattern_id": "HIGH_COURT_NOT_JUSTIFIED",
+            "title": "High Court decision not justified",
+            "outcome_type": "Accepted",
+            "description": "Used when the higher court finds that the lower court's decision cannot stand.",
+            "score": 3.6466390349897715,
+            "matched_keywords": [
+                "indefensible",
+                "not justified"
+            ],
+            "matched_lime_words": [
+                "indefensible"
+            ]
+        }
+    ],
+    "legal_pattern_matching_basis": "raw_model_tendency",
+    "human_readable_explanation": "The system returned Uncertain instead of forcing an Accepted or Rejected result. The raw model tendency was Accepted, but the confidence was 0.9535 and the probability margin was 0.9070. The probability of Accepted was 0.9535, while the probability of Rejected was 0.0465. The reason for abstaining was: The model confidence is below the legal decision threshold or the probability margin between classes is too small. The main diagnostic LIME words were: aside, set, judgment, costs, indefensible, taking. These words matched legal outcome patterns related to the raw model tendency, such as: Judgment set aside, High Court decision not justified. Additional contextual legal patterns were: Public interest litigation issue, Costs order. Because this is a legal decision-support system, the related legal patterns are shown for reference only, and the final conclusion should be made by a human legal expert. Recommendation: Human legal review is required before making any conclusion.",
+    "model_path": "/Users/danial/Desktop/legal_prediction/models/final/final_student_chunked_judgment.pt",
+    "threshold_path": "/Users/danial/Desktop/legal_prediction/models/final/final_chunked_threshold.json",
+    "legal_norms_path": "/Users/danial/Desktop/legal_prediction/legal_dict/legal_norms.csv",
+    "settings": {
+        "lime_num_samples": 500,
+        "top_k_words": 12,
+        "top_k_patterns": 5,
+        "include_all_patterns": false,
+        "model_decision_threshold": 0.3699999999999999,
+        "abstain_confidence_threshold": 0.99,
+        "abstain_margin_threshold": 0.3
+    },
+    "responsible_ai_note": "This system is a legal decision-support prototype. If confidence is below the abstain threshold or the probability margin is too small, the system returns Uncertain and recommends human legal review."
+}

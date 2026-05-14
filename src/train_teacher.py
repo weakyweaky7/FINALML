@@ -36,8 +36,6 @@ from dataset import LegalDataset
 from modeling import TeacherModel
 
 
-# Для первого запуска можно оставить лимит, чтобы проверить код быстрее.
-# Потом для финальной тренировки поставь None.
 TRAIN_SAMPLE_SIZE = 4000
 VAL_SAMPLE_SIZE = 1000
 

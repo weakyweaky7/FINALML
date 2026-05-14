@@ -1,0 +1,26 @@
+{
+    "model_name": "Final Chunked Judgment Student BERT",
+    "task": "Binary legal judgment prediction: Accepted vs Rejected",
+    "label_mapping": {
+        "0": "Rejected",
+        "1": "Accepted"
+    },
+    "input_column": "judgement_masked",
+    "architecture": "Teacher reads proof_sentence_masked; Student is fine-tuned on judgement_masked chunks; final prediction uses max pooling over chunks.",
+    "final_model_path": "models/final/final_student_chunked_judgment.pt",
+    "threshold": 0.37,
+    "test_metrics": {
+        "accuracy": 0.7285,
+        "precision": 0.6757,
+        "recall": 0.8085,
+        "f1": 0.7361,
+        "roc_auc": 0.8329,
+        "gini": 0.6659
+    },
+    "chunking": {
+        "chunk_size": 256,
+        "chunk_stride": 224,
+        "max_chunks_per_document": 3,
+        "pooling": "max"
+    }
+}

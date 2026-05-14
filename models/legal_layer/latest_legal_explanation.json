@@ -1,0 +1,118 @@
+{
+    "prediction_result": {
+        "prediction": "Accepted",
+        "predicted_label": 1,
+        "probability_accepted": 0.960170328617096,
+        "confidence": 0.960170328617096,
+        "threshold": 0.3699999999999999,
+        "chunks_analyzed": 1,
+        "chunk_probabilities": [
+            0.960170328617096
+        ],
+        "most_influential_chunk_index": 0,
+        "most_influential_chunk_probability": 0.960170328617096,
+        "most_influential_chunk_text": "the appeal is allowed and the judgment of the high court is set aside."
+    },
+    "true_label": null,
+    "filtered_lime": {
+        "supportive_words": [
+            {
+                "word": "aside",
+                "weight": 0.20518665775290734,
+                "absolute_weight": 0.20518665775290734
+            },
+            {
+                "word": "allowed",
+                "weight": 0.10164217141091829,
+                "absolute_weight": 0.10164217141091829
+            },
+            {
+                "word": "set",
+                "weight": 0.0851274330245066,
+                "absolute_weight": 0.0851274330245066
+            },
+            {
+                "word": "court",
+                "weight": 0.0332884586874665,
+                "absolute_weight": 0.0332884586874665
+            },
+            {
+                "word": "judgment",
+                "weight": 0.027751729053071092,
+                "absolute_weight": 0.027751729053071092
+            },
+            {
+                "word": "high",
+                "weight": 0.01797861446022882,
+                "absolute_weight": 0.01797861446022882
+            }
+        ],
+        "opposing_words": [
+            {
+                "word": "appeal",
+                "weight": -0.046943768294792125,
+                "absolute_weight": 0.046943768294792125
+            }
+        ],
+        "removed_noise_examples": [
+            "the",
+            "in",
+            "and",
+            "for",
+            "outcome",
+            "word"
+        ]
+    },
+    "related_legal_patterns": [
+        {
+            "pattern_id": "JUDGMENT_SET_ASIDE",
+            "title": "Judgment set aside",
+            "outcome_type": "Accepted",
+            "description": "Used when a previous judgment is overturned or found legally unsustainable.",
+            "score": 13.414497306694933,
+            "matched_keywords": [
+                "aside",
+                "high court set aside",
+                "judgment",
+                "judgment set aside",
+                "set aside"
+            ],
+            "matched_lime_words": [
+                "aside",
+                "court",
+                "high",
+                "judgment",
+                "set"
+            ]
+        },
+        {
+            "pattern_id": "HIGH_COURT_NOT_JUSTIFIED",
+            "title": "High Court decision not justified",
+            "outcome_type": "Accepted",
+            "description": "Used when the higher court finds that the lower court's decision cannot stand.",
+            "score": 4.9515704538870695,
+            "matched_keywords": [
+                "set aside"
+            ],
+            "matched_lime_words": [
+                "aside",
+                "set"
+            ]
+        },
+        {
+            "pattern_id": "APPEAL_ACCEPTED",
+            "title": "Appeal accepted / allowed",
+            "outcome_type": "Accepted",
+            "description": "Used when the court accepts or allows the appeal.",
+            "score": 1.5082108570545913,
+            "matched_keywords": [
+                "allowed"
+            ],
+            "matched_lime_words": [
+                "allowed"
+            ]
+        }
+    ],
+    "source_lime_file": "/Users/danial/Desktop/legal_prediction/models/lime_explanations/latest_lime_explanation.json",
+    "legal_norms_file": "/Users/danial/Desktop/legal_prediction/legal_dict/legal_norms.csv"
+}

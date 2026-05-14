@@ -1,0 +1,119 @@
+{
+    "prediction_result": {
+        "prediction": "Accepted",
+        "predicted_label": 1,
+        "probability_accepted": 0.960170328617096,
+        "confidence": 0.960170328617096,
+        "threshold": 0.3699999999999999,
+        "chunks_analyzed": 1,
+        "chunk_probabilities": [
+            0.960170328617096
+        ],
+        "most_influential_chunk_index": 0,
+        "most_influential_chunk_probability": 0.960170328617096,
+        "most_influential_chunk_text": "the appeal is allowed and the judgment of the high court is set aside."
+    },
+    "lime_result": {
+        "explained_label": 1,
+        "explained_class": "Accepted",
+        "num_features": 12,
+        "num_samples": 500,
+        "lime_weights": [
+            {
+                "word": "aside",
+                "weight": 0.20518665775290734
+            },
+            {
+                "word": "allowed",
+                "weight": 0.10164217141091829
+            },
+            {
+                "word": "set",
+                "weight": 0.0851274330245066
+            },
+            {
+                "word": "appeal",
+                "weight": -0.046943768294792125
+            },
+            {
+                "word": "court",
+                "weight": 0.0332884586874665
+            },
+            {
+                "word": "judgment",
+                "weight": 0.027751729053071092
+            },
+            {
+                "word": "high",
+                "weight": 0.01797861446022882
+            },
+            {
+                "word": "the",
+                "weight": 0.017498036501602064
+            },
+            {
+                "word": "and",
+                "weight": 0.015288365729366132
+            },
+            {
+                "word": "of",
+                "weight": 0.004665859312757578
+            },
+            {
+                "word": "is",
+                "weight": -0.002172736776481465
+            }
+        ],
+        "supportive_words": [
+            {
+                "word": "aside",
+                "weight": 0.20518665775290734
+            },
+            {
+                "word": "allowed",
+                "weight": 0.10164217141091829
+            },
+            {
+                "word": "set",
+                "weight": 0.0851274330245066
+            },
+            {
+                "word": "court",
+                "weight": 0.0332884586874665
+            },
+            {
+                "word": "judgment",
+                "weight": 0.027751729053071092
+            },
+            {
+                "word": "high",
+                "weight": 0.01797861446022882
+            },
+            {
+                "word": "the",
+                "weight": 0.017498036501602064
+            },
+            {
+                "word": "and",
+                "weight": 0.015288365729366132
+            },
+            {
+                "word": "of",
+                "weight": 0.004665859312757578
+            }
+        ],
+        "opposing_words": [
+            {
+                "word": "appeal",
+                "weight": -0.046943768294792125
+            },
+            {
+                "word": "is",
+                "weight": -0.002172736776481465
+            }
+        ]
+    },
+    "true_label": null,
+    "model_path": "/Users/danial/Desktop/legal_prediction/models/final/final_student_chunked_judgment.pt",
+    "threshold_path": "/Users/danial/Desktop/legal_prediction/models/final/final_chunked_threshold.json"
+}

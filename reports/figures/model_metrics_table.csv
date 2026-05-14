@@ -1,0 +1,4 @@
+Model,Input,Accuracy,Precision,Recall,F1-score,ROC-AUC,Gini,Role
+Baseline,judgement_masked,-,-,-,0.7460,0.8371,-,classical comparison
+Teacher LegalBERT,proof_sentence_masked,0.7970,-,-,0.7706,0.9027,0.8054,knowledge source
+Final Student LegalBERT,judgement chunks,0.7285,0.6757,0.8085,0.7361,0.8329,0.6659,deployed model

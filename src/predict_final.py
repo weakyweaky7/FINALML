@@ -17,9 +17,6 @@ from config import (
 from modeling import StudentModel
 
 
-# ============================================================
-# Final model settings
-# ============================================================
 
 FINAL_DIR = MODELS_DIR / "final"
 
@@ -33,12 +30,10 @@ CHUNK_SIZE = 256
 CHUNK_STRIDE = 224
 MAX_CHUNKS_PER_DOC = 3
 
-# Safety thresholds for legal decision-support.
-# If confidence is below this value, the system returns "Uncertain".
+
 ABSTAIN_CONFIDENCE_THRESHOLD = 0.70
 
-# If the probability gap between Accepted and Rejected is too small,
-# the system also returns "Uncertain".
+
 ABSTAIN_MARGIN_THRESHOLD = 0.30
 
 LABELS = {
@@ -46,10 +41,6 @@ LABELS = {
     1: "Accepted",
 }
 
-
-# ============================================================
-# Loading helpers
-# ============================================================
 
 def get_model_path():
     if FINAL_MODEL_PATH.exists():
@@ -99,10 +90,6 @@ def load_model():
 
     return model, model_path
 
-
-# ============================================================
-# Uncertainty / Abstain Mode
-# ============================================================
 
 def apply_abstain_mode(
     probability_accepted,
@@ -222,9 +209,6 @@ def apply_abstain_mode(
     }
 
 
-# ============================================================
-# Chunking
-# ============================================================
 
 def select_evenly(chunks, max_chunks):
     """
@@ -352,10 +336,6 @@ def predict_judgment(
     return result
 
 
-# ============================================================
-# Input helpers
-# ============================================================
-
 def load_text_from_file(path):
     with open(path, "r", encoding="utf-8") as f:
         return f.read()
@@ -437,10 +417,6 @@ def print_prediction(result, true_label=None):
     print("==================================================")
 
 
-# ============================================================
-# Main
-# ============================================================
-
 def main():
     parser = argparse.ArgumentParser(
         description="Final prediction for chunked legal judgment model."
@@ -505,7 +481,6 @@ def main():
 
     tokenizer = AutoTokenizer.from_pretrained(MODEL_NAME)
 
-    # Suppress long-text tokenizer warning.
     tokenizer.model_max_length = int(1e9)
 
     true_label = None

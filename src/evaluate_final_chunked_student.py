@@ -27,12 +27,6 @@ from config import (
 from modeling import StudentModel
 
 
-# ============================================================
-# Evaluation settings
-# ============================================================
-
-# For final report, use None to evaluate the full test set.
-# If it is too slow on Mac, temporarily set TEST_SAMPLE_SIZE = 300.
 TEST_SAMPLE_SIZE = None
 
 CHUNK_SIZE = 256
@@ -44,9 +38,6 @@ CHUNKED_THRESHOLD_PATH = MODELS_DIR / "chunked_judgment_threshold.json"
 TEST_METRICS_PATH = MODELS_DIR / "final_chunked_test_metrics.json"
 
 
-# ============================================================
-# Data preparation
-# ============================================================
 
 def prepare_dataframe(path, sample_size=None):
     df = pd.read_csv(path)
@@ -180,7 +171,6 @@ def predict_document(model, tokenizer, text):
     with torch.no_grad():
         chunk_logits = model(input_ids_tensor, attention_mask_tensor).view(-1)
 
-        # Max pooling over chunk logits.
         document_logit = torch.max(chunk_logits)
 
         document_probability = torch.sigmoid(document_logit).item()
@@ -188,9 +178,6 @@ def predict_document(model, tokenizer, text):
     return document_probability, len(chunk_bodies)
 
 
-# ============================================================
-# Metrics
-# ============================================================
 
 def compute_metrics(y_true, y_probs, threshold):
     y_probs = np.array(y_probs)
@@ -244,9 +231,6 @@ def load_saved_threshold():
     return threshold
 
 
-# ============================================================
-# Main evaluation
-# ============================================================
 
 def main():
     print("Final Test Evaluation: Chunked Judgment Student")

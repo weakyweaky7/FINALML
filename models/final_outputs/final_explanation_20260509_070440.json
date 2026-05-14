@@ -1,0 +1,230 @@
+{
+    "prediction_result": {
+        "prediction": "Accepted",
+        "predicted_label": 1,
+        "probability_accepted": 0.9535191655158997,
+        "confidence": 0.9535191655158997,
+        "threshold": 0.3699999999999999,
+        "chunks_analyzed": 3,
+        "chunk_probabilities": [
+            0.13328425586223602,
+            0.1313876509666443,
+            0.9535191655158997
+        ],
+        "most_influential_chunk_index": 2,
+        "most_influential_chunk_probability": 0.9535191655158997,
+        "most_influential_chunk_text": "fide object. since in service matters public interest litigation cannot be filed there is no scope for taking action for contempt, particularly, when the petition is itself not maintainable. in any event, by order dated 15. 4. 2002 this court had stayed operation of the high courts order. judged in the above said background the high court was not justified in entertaining the writ petition. the judgment of the high court is indefensible and is therefore set aside. the appeals are [ outcome _ word ] with no orders as to costs."
+    },
+    "true_label": 1,
+    "lime_result_raw": {
+        "explained_label": 1,
+        "explained_class": "Accepted",
+        "num_features": 10,
+        "num_samples": 300,
+        "lime_weights": [
+            {
+                "word": "aside",
+                "weight": 0.2681495240709837
+            },
+            {
+                "word": "set",
+                "weight": 0.13758581523412347
+            },
+            {
+                "word": "judgment",
+                "weight": 0.0925789491342194
+            },
+            {
+                "word": "indefensible",
+                "weight": 0.0745624376725564
+            },
+            {
+                "word": "of",
+                "weight": 0.052619070709299
+            },
+            {
+                "word": "litigation",
+                "weight": -0.04385523492295507
+            },
+            {
+                "word": "the",
+                "weight": 0.040037640588300644
+            },
+            {
+                "word": "2002",
+                "weight": -0.027902233239053005
+            },
+            {
+                "word": "court",
+                "weight": -0.02767895187500299
+            },
+            {
+                "word": "matters",
+                "weight": -0.027533786528276736
+            }
+        ],
+        "supportive_words": [
+            {
+                "word": "aside",
+                "weight": 0.2681495240709837
+            },
+            {
+                "word": "set",
+                "weight": 0.13758581523412347
+            },
+            {
+                "word": "judgment",
+                "weight": 0.0925789491342194
+            },
+            {
+                "word": "indefensible",
+                "weight": 0.0745624376725564
+            },
+            {
+                "word": "of",
+                "weight": 0.052619070709299
+            },
+            {
+                "word": "the",
+                "weight": 0.040037640588300644
+            }
+        ],
+        "opposing_words": [
+            {
+                "word": "litigation",
+                "weight": -0.04385523492295507
+            },
+            {
+                "word": "2002",
+                "weight": -0.027902233239053005
+            },
+            {
+                "word": "court",
+                "weight": -0.02767895187500299
+            },
+            {
+                "word": "matters",
+                "weight": -0.027533786528276736
+            }
+        ]
+    },
+    "filtered_lime": {
+        "supportive_words": [
+            {
+                "word": "aside",
+                "weight": 0.2681495240709837,
+                "absolute_weight": 0.2681495240709837
+            },
+            {
+                "word": "set",
+                "weight": 0.13758581523412347,
+                "absolute_weight": 0.13758581523412347
+            },
+            {
+                "word": "judgment",
+                "weight": 0.0925789491342194,
+                "absolute_weight": 0.0925789491342194
+            },
+            {
+                "word": "indefensible",
+                "weight": 0.0745624376725564,
+                "absolute_weight": 0.0745624376725564
+            }
+        ],
+        "opposing_words": [
+            {
+                "word": "litigation",
+                "weight": -0.04385523492295507,
+                "absolute_weight": 0.04385523492295507
+            },
+            {
+                "word": "court",
+                "weight": -0.02767895187500299,
+                "absolute_weight": 0.02767895187500299
+            },
+            {
+                "word": "matters",
+                "weight": -0.027533786528276736,
+                "absolute_weight": 0.027533786528276736
+            }
+        ],
+        "removed_noise_examples": [
+            "the",
+            "in",
+            "and",
+            "of",
+            "is",
+            "outcome",
+            "word"
+        ]
+    },
+    "related_legal_patterns": [
+        {
+            "pattern_id": "JUDGMENT_SET_ASIDE",
+            "title": "Judgment set aside",
+            "outcome_type": "Accepted",
+            "description": "Used when a previous judgment is overturned or found legally unsustainable.",
+            "score": 16.176454554388798,
+            "matched_keywords": [
+                "aside",
+                "indefensible",
+                "judgment",
+                "judgment set aside",
+                "not justified",
+                "set aside"
+            ],
+            "matched_lime_words": [
+                "aside",
+                "indefensible",
+                "judgment",
+                "set"
+            ]
+        },
+        {
+            "pattern_id": "PUBLIC_INTEREST_LITIGATION",
+            "title": "Public interest litigation issue",
+            "outcome_type": "Neutral",
+            "description": "Used when the case discusses maintainability of public interest litigation or related procedural issues.",
+            "score": 5.0,
+            "matched_keywords": [
+                "public interest litigation",
+                "service matters"
+            ],
+            "matched_lime_words": []
+        },
+        {
+            "pattern_id": "HIGH_COURT_NOT_JUSTIFIED",
+            "title": "High Court decision not justified",
+            "outcome_type": "Accepted",
+            "description": "Used when the higher court finds that the lower court's decision cannot stand.",
+            "score": 3.872812188362782,
+            "matched_keywords": [
+                "indefensible",
+                "not justified"
+            ],
+            "matched_lime_words": [
+                "indefensible"
+            ]
+        },
+        {
+            "pattern_id": "COSTS_ORDER",
+            "title": "Costs order",
+            "outcome_type": "Neutral",
+            "description": "Used when the judgment discusses legal costs.",
+            "score": 2.5,
+            "matched_keywords": [
+                "no orders as to costs"
+            ],
+            "matched_lime_words": []
+        }
+    ],
+    "human_readable_explanation": "The system predicted Accepted with confidence 0.9535. The most influential chunk produced probability 0.9535 for Accepted. The main supporting words were: aside, set, judgment, indefensible. These words matched the following legal outcome patterns: Judgment set aside, Public interest litigation issue, High Court decision not justified. This suggests that the selected part of the judgment contains language commonly associated with an accepted or allowed appeal, such as setting aside a previous judgment.",
+    "model_path": "/Users/danial/Desktop/legal_prediction/models/final/final_student_chunked_judgment.pt",
+    "threshold_path": "/Users/danial/Desktop/legal_prediction/models/final/final_chunked_threshold.json",
+    "legal_norms_path": "/Users/danial/Desktop/legal_prediction/legal_dict/legal_norms.csv",
+    "settings": {
+        "lime_num_samples": 300,
+        "top_k_words": 10,
+        "top_k_patterns": 5
+    }
+}
